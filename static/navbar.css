@@ -1,0 +1,20 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 1.5rem;
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(230, 84%, 10%);
+    position: fixed;
+    top: 0;
+}
+
+.navbar-links {
+    display: flex;
+    flex-flow: nowrap row;
+    gap: 1.5rem;
+    list-style-type: none;
+    justify-content: space-between;
+    align-items: center;
+}
